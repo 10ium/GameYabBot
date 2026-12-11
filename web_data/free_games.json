@@ -1,24 +1,5 @@
 [
     {
-        "title": "Call of Juarez: Gunslinger",
-        "id_in_db": "call-of-juarez-gunslinger@1796840143",
-        "store": "other",
-        "url": "https://itad.link/01a25c04-7bec-730d-9159-3e1e86034a43/",
-        "is_free": true,
-        "discount_text": "100% Off",
-        "steam_app_id": "3020",
-        "description": "Please note as of October 2024, the online features for this game will no longer be supported. Call of Juarez is an epic adventure western themed FPS game. The player alternately assumes the roles of two distinct, antagonistic characters: a sneaking fugitive Billy and his hunter the reverend Ray. Apart from the highly interesting, emotional and psychological aspect of the link between the two characters, the player will experience a variety of gameplay with many differences whilst playing a particular character. The game features fast paced revolver duels using historically accurate firearms, horseback riding, mounted combat and stealth actions in memorable locations set after Western movies. Emergent gameplay based on accurate simulation of not only rigid bodies and rag-dolls but also liquids, gases, fire and smoke makes the gameplay innovative and non-linear. Very serious approach to the Wild West theme and detailed reconstruction of the character and visuals of that times The use of physics and innovative simulation of fire, liquids, dust, smokes and gases to construct emergent gameplay State of the art graphics making use of the top technology graphics cards features on todays cards Playing 2 distinct characters with different abilities and different gameplay Horseback riding and saddle shooting, gunfighter duels Using the whip to fight, move objects and move the player's character Legendary weapons form the Gold Fever era and full akimbo mode for the hands on approach Exhilarating storyline with full of twists and turns in this exciting Western Genre.",
-        "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020/header.jpg?t=1729249870",
-        "genres": [
-            "Action"
-        ],
-        "is_multiplayer": true,
-        "is_online": false,
-        "age_rating": "17",
-        "is_dlc_or_addon": false,
-        "persian_summary": "Please note as of October 2024, the online features for this game will no longer be supported. Call of Juarez is an epic adventure western themed FPS game. The player alternately assumes the roles of two distinct, antagonistic characters: a sneaking fugitive Billy and his hunter the reverend Ray. Apart from the highly interesting, emotional and psychological aspect of the link between the two characters, the player will experience a variety of gameplay with many differences whilst playing a particular character. The game features fast paced revolver duels using historically accurate firearms, horseback riding, mounted combat and stealth actions in memorable locations set after Western movies. Emergent gameplay based on accurate simulation of not only rigid bodies and rag-dolls but also liquids, gases, fire and smoke makes the gameplay innovative and non-linear. Very serious approach to the Wild West theme and detailed reconstruction of the character and visuals of that times The use..."
-    },
-    {
         "title": "Julai",
         "id_in_db": "julai@1796662362",
         "store": "other",
@@ -31,7 +12,7 @@
         "description": ""
     },
     {
-        "title": "Pinlody Midnight Gold",
+        "title": "PInlody Midnight Gold",
         "id_in_db": "pinlody-midnight-gold@1796867931",
         "store": "other",
         "url": "https://itad.link/01a1b895-5ced-729e-b840-36763e0e04b1/",
@@ -47,7 +28,7 @@
         "is_multiplayer": false,
         "is_online": false,
         "is_dlc_or_addon": false,
-        "persian_summary": "Spain, a winter of plague. Every door of the monastery was shut, and when anyone knocked, no one answered. You are the porter. At midnight the bell rings, and you wake. The house is dark and snowed in, yet it is not empty. In the library, a brother is still writing by candlelight. In the guest house, a traveller sits before a cold stove. All through the house, someone is waiting for a mercy that was never shown. Fourteen Works of Mercy Seven are done with your hands: light a fire, carry water, take down a bricked-up wall. Seven are done with words: each is a conversation of three rounds, where the kindest answer is not always the right one. When a work is done, a name appears and the bell tolls once. Nothing to Fight No enemies, no timers, no game over. Every puzzle runs on cause and effect, and the music follows what you do: light the kitchen fire, and a guitar and a frame drum come in. A House Built over Centuries The deeper you go, the older it gets: Roman stones, a Moorish cistern..."
+        "persian_summary": "اسپانیا، زمستان طاعون. تمام درهای صومعه بسته بود و وقتی کسی در می زد، کسی جواب نمی داد. تو باربر هستی در نیمه شب زنگ به صدا در می آید و شما بیدار می شوید. خانه تاریک است و برف می‌بارد، اما خالی نیست. در کتابخانه، برادری هنوز زیر نور شمع مشغول نوشتن است. در مهمانسرا مسافری جلوی اجاق سرد می نشیند. در تمام خانه، کسی منتظر رحمتی است که هرگز نشان داده نشد. چهارده کار رحمت هفت با دستان شما انجام می شود: آتش روشن کنید، آب ببرید، یک دیوار آجری را خراب کنید. هفت مورد با کلمات انجام می شود: هر کدام یک مکالمه سه دور است که مهربان ترین پاسخ همیشه درست نیست. وقتی یک کار تمام می شود، یک نام ظاهر می شود و زنگ یک بار به صدا در می آید. چیزی برای مبارزه وجود ندارد بدون دشمن، بدون تایمر، بدون بازی تمام شده است. هر پازلی بر اساس علت و معلول اجرا می‌شود و موسیقی به دنبال کاری است که شما انجام می‌دهید: آتش آشپزخانه را روشن کنید، و یک گیتار و یک قاب درام وارد می‌شوند. خانه‌ای که در طول قرن‌ها ساخته شده است، هر چه عمیق‌تر بروید، قدیمی‌تر می‌شود: سنگ‌های رومی، یک آب انبار موری..."
     },
     {
         "title": "Skull and Bones Deluxe Edition",
@@ -67,7 +48,7 @@
         "is_online": true,
         "age_rating": "17",
         "is_dlc_or_addon": true,
-        "persian_summary": "Experience fast, tactical, and explosive ship-to-ship battles built around positioning, timing, and powerful weapon loadouts. Command a variety of unique ship classes – each with distinct roles, perks, and strengths. Customize your vessel to reflect your strategy and playstyle. Join forces with fellow captains to form a fleet of up to 20 players to take on challenging world events, fortified settlements, and pirate hunters. Face new threats and mythical encounters as the world continuously expands with regular content updates. Navigate through a richly realized Indian Ocean with dynamic weather, turbulent waters, hostile factions, roaming threats, and opportunities for high-risk, high-reward encounters. Persistent internet connection, Ubisoft Account, Microsoft Account, and Game Pass Ultimate or Core (subscriptions sold separately) required."
+        "persian_summary": "نبردهای کشتی به کشتی سریع، تاکتیکی و انفجاری را که در مورد موقعیت یابی، زمان بندی و بارگیری سلاح های قدرتمند ساخته شده اند، تجربه کنید. انواع کلاس های کشتی منحصر به فرد را فرماندهی کنید - هر کدام با نقش ها، امتیازات و نقاط قوت مجزا. کشتی خود را برای بازتاب استراتژی و سبک بازی خود سفارشی کنید. به نیروهای دیگر کاپیتان بپیوندید تا ناوگانی متشکل از 20 بازیکن تشکیل دهید تا در رویدادهای چالش برانگیز جهان، شهرک های مستحکم و شکارچیان دزدان دریایی شرکت کنید. با تهدیدهای جدید و برخوردهای افسانه ای روبرو شوید زیرا جهان به طور مداوم با به روز رسانی منظم محتوا گسترش می یابد. در اقیانوس هند با آب و هوای پویا، آب‌های متلاطم، گروه‌های متخاصم، تهدیدات رومینگ، و فرصت‌هایی برای مواجهه‌های پرخطر و با پاداش حرکت کنید. اتصال دائمی اینترنت، حساب Ubisoft، حساب مایکروسافت، و Game Pass Ultimate یا Core (اشتراک‌ها به طور جداگانه فروخته می‌شوند) مورد نیاز است."
     },
     {
         "title": "Wondering Heart",
@@ -85,7 +66,7 @@
         "is_multiplayer": true,
         "is_online": false,
         "is_dlc_or_addon": false,
-        "persian_summary": "Civilization VI offers new ways to engage with your world: cities now physically expand across the map, active research in technology and culture unlocks new potential, and competing leaders will pursue their own agendas based on their historical traits as you race for one of five ways to achieve victory in the game. ‎‏‏‎‎‏‏‎ See the marvels of your empire spread across the map like never before. Each district, wonder, and improvement is built on its own hex, allowing you to customize your city to your heart’s content. From the Commercial Hub to the Spaceport, every district provides unique and powerful bonuses. Pick and choose which districts to build to fit your needs! Build better than your opponents, place yourself strategically for your allies, and become the best civilization on Earth. Boost your civilization’s progress through history to unlock powerful bonuses before anyone else! To advance more quickly, use your units to actively explore, develop your environment, and..."
+        "persian_summary": "Civilization VI راه‌های جدیدی برای تعامل با دنیای شما ارائه می‌کند: شهرها اکنون به صورت فیزیکی در سراسر نقشه گسترش می‌یابند، تحقیقات فعال در فناوری و فرهنگ پتانسیل جدیدی را باز می‌کند، و رهبران رقیب برنامه‌های خود را بر اساس ویژگی‌های تاریخی خود دنبال می‌کنند، زیرا شما برای یکی از پنج راه برای دستیابی به پیروزی در بازی رقابت می‌کنید. شگفتی های امپراطوری خود را در سراسر نقشه مشاهده کنید که قبلاً هرگز دیده نشده بود. هر منطقه، شگفتی، و بهبود بر اساس سحرخیز خاص خود ساخته شده است و به شما امکان می دهد شهر خود را مطابق با دلخواه خود سفارشی کنید. از مرکز تجاری تا بندر فضایی، هر منطقه پاداش های منحصر به فرد و قدرتمندی را ارائه می دهد. انتخاب کنید و انتخاب کنید که کدام منطقه را متناسب با نیازهای خود بسازید! بهتر از مخالفان خود بسازید، خود را به صورت استراتژیک برای متحدان خود قرار دهید و به بهترین تمدن روی زمین تبدیل شوید. پیشرفت تمدن خود را در طول تاریخ تقویت کنید تا قبل از هر کس دیگری قفل پاداش های قدرتمند را باز کنید! برای پیشرفت سریعتر، از واحدهای خود برای کاوش فعال، توسعه محیط خود و... استفاده کنید."
     },
     {
         "title": "Zi",
@@ -106,6 +87,6 @@
         "is_multiplayer": true,
         "is_online": true,
         "is_dlc_or_addon": false,
-        "persian_summary": "ZI Survival You are stranded in the vast expanse of the island. Alone, without any means to call for help, you must do what you can to survive. Explore on land as you hunt for supplies to craft the tools, weapons, and base you’ll need to stay alive. Stay sharp: hunger, thirst, and exposure conspire against you as you brave treacherous elements and the dangerous creatures. Stay Alive! Havesting Rocks, Trees, Animals, AI. Build your base or solo or with your friends. Building and Upgrading Upgrade items and buildings. Explore various caves and planet locations. AI Different AI zombies, and many more. Rare monsters or random zombie horde spawns at world. Point Of Interest World map with point of interest. Dynamic & Static spawn world loot tables, which provides different challenge on every game play. Craft items with better quality and invest into skill points. Different AI behaviours, depending on Sight, Sounds, Health levels, day or night cycle. Quests and levelling system."
+        "persian_summary": "ZI Survival شما در وسعت وسیع جزیره گیر افتاده اید. به تنهایی، بدون هیچ وسیله ای برای درخواست کمک، باید هر کاری که می توانید برای زنده ماندن انجام دهید. در حالی که به دنبال منابع برای ساخت ابزار، سلاح و پایگاهی که برای زنده ماندن به آن نیاز دارید، در خشکی کاوش کنید. تیز بمانید: گرسنگی، تشنگی، و قرار گرفتن در معرض شما به عنوان شما عناصر خائن و موجودات خطرناک شجاع، علیه شما توطئه می کنند. زنده بمان! داشتن سنگ، درخت، حیوانات، هوش مصنوعی. پایگاه یا انفرادی یا با دوستان خود بسازید. ساخت و ارتقاء اقلام و ساختمان ها را ارتقا دهید. غارها و مکان‌های سیاره‌ای مختلف را کاوش کنید. AI زامبی های مختلف هوش مصنوعی و بسیاری موارد دیگر. هیولاهای نادر یا گروه ترکان و مغولان زامبی تصادفی در جهان تولید می شوند. نقطه مورد علاقه نقشه جهان با نقطه مورد علاقه. پویا و استاتیک جداول لوت جهانی را ایجاد می کنند که چالش های مختلفی را در هر بازی ارائه می دهد. اقلام را با کیفیت بهتر بسازید و روی امتیازات مهارت سرمایه گذاری کنید. رفتارهای هوش مصنوعی متفاوت، بسته به بینایی، صداها، سطح سلامت، چرخه روز یا شب. کوئست ها و سیستم تسطیح."
     }
 ]
