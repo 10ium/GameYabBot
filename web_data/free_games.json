@@ -6,7 +6,6 @@
         "url": "https://itad.link/018d996a-d97d-732a-a353-5069127c7a6b/",
         "is_free": true,
         "discount_text": "100% Off",
-        "image_url": "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/the_coffin_of_andy_and_july_cover_art.png",
         "is_dlc_or_addon": false,
         "persian_summary": "",
         "description": ""
@@ -18,17 +17,19 @@
         "url": "https://itad.link/01a1b895-5ced-729e-b840-36763e0e04b1/",
         "is_free": true,
         "discount_text": "100% Off",
-        "steam_app_id": "5566800",
-        "description": "Spain, a winter of plague. Every door of the monastery was shut, and when anyone knocked, no one answered. You are the porter. At midnight the bell rings, and you wake. The house is dark and snowed in, yet it is not empty. In the library, a brother is still writing by candlelight. In the guest house, a traveller sits before a cold stove. All through the house, someone is waiting for a mercy that was never shown. Fourteen Works of Mercy Seven are done with your hands: light a fire, carry water, take down a bricked-up wall. Seven are done with words: each is a conversation of three rounds, where the kindest answer is not always the right one. When a work is done, a name appears and the bell tolls once. Nothing to Fight No enemies, no timers, no game over. Every puzzle runs on cause and effect, and the music follows what you do: light the kitchen fire, and a guitar and a frame drum come in. A House Built over Centuries The deeper you go, the older it gets: Roman stones, a Moorish cistern and a Romanesque crypt below; a Gothic nave and Renaissance cloisters above; a Baroque sacristy all in gold. No one sings here any more. The old chants are played on viols, harp, organ and cornett. One long night, from midnight to dawn Play as a brother or a sister",
-        "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5566800/971dbd74b93010d4dc5e4570cc6183f9769380f7/header.jpg?t=1796643798",
+        "steam_app_id": "4520900",
+        "description": "Somewhere in the endless city, another survivor has built a Rig to beat yours. The City of Endless is a run-based auto-battler with asynchronous PvP: ride the rails, arrange weapons, gear and skills into combos, and at midnight your Rig fights another player's build. What was once a utopia now stretches on forever thanks to magic gone awry. Scavenge, barter and arm your Rig as you push into the infinite sprawl. Its inhabitants are dangerous. The other survivors are worse. Every painting, model and sound in The City of Endless was made by our small team in Australia. No generative AI, anywhere. Arrange over 70 weapons, items, gear and skills into combos built to break another player's board. Upgrade each from bronze to silver, gold and diamond, and rearrange your board around whatever you scavenge. More items and skills are on the way. At midnight on each in-game day your Rig fights another player's. Monsters can't take your lives, but other players can: lose this fight and you lose one of your 5 lives. Every fight shows you a rival's build to learn from, and each day your Rig joins the pool other players fight. Time only moves forward when you do, so you can play at your own pace. You have 10 in-game days and 5 lives to reach the core. Choose your Rig's direction, piece together perks and resources, and survive every midnight fight on the way. The deeper you go, the better the resources and the more complicated the items. Only the most devious boards top the leaderboards. Once every in-game day you'll fight one of The City's inhabitants, over a dozen of them twisted into dark monsters. Choose your opponents wisely: beating them earns the experience to level up your Rig and expand its space before midnight. Complete challenges and earn achievements to unlock new skins, patterns and attachments for your Rig, so every player who faces it knows it's you. How long can you keep your life on the rails?",
+        "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4520900/1e2ad5a20cd6e82ef6994ba58af97a5a84dc5f56/header.jpg?t=1797137065",
         "genres": [
-            "Adventure",
-            "Indie"
+            "Casual",
+            "Indie",
+            "Strategy",
+            "Early Access"
         ],
-        "is_multiplayer": false,
+        "is_multiplayer": true,
         "is_online": false,
         "is_dlc_or_addon": false,
-        "persian_summary": "اسپانیا، زمستان طاعون. تمام درهای صومعه بسته بود و وقتی کسی در می زد، کسی جواب نمی داد. تو باربر هستی در نیمه شب زنگ به صدا در می آید و شما بیدار می شوید. خانه تاریک است و برف می‌بارد، اما خالی نیست. در کتابخانه، برادری هنوز زیر نور شمع مشغول نوشتن است. در مهمانسرا مسافری جلوی اجاق سرد می نشیند. در تمام خانه، کسی منتظر رحمتی است که هرگز نشان داده نشد. چهارده کار رحمت هفت با دستان شما انجام می شود: آتش روشن کنید، آب ببرید، یک دیوار آجری را خراب کنید. هفت مورد با کلمات انجام می شود: هر کدام یک مکالمه سه دور است که مهربان ترین پاسخ همیشه درست نیست. وقتی یک کار تمام می شود، یک نام ظاهر می شود و زنگ یک بار به صدا در می آید. چیزی برای مبارزه وجود ندارد بدون دشمن، بدون تایمر، بدون بازی تمام شده است. هر پازلی بر اساس علت و معلول اجرا می‌شود و موسیقی به دنبال کاری است که شما انجام می‌دهید: آتش آشپزخانه را روشن کنید، و یک گیتار و یک قاب درام وارد می‌شوند. خانه‌ای که در طول قرن‌ها ساخته شده است، هر چه عمیق‌تر بروید، قدیمی‌تر می‌شود: سنگ‌های رومی، یک آب انبار موری..."
+        "persian_summary": "جایی در شهر بی پایان، بازمانده دیگری ریگ ساخته است تا شما را شکست دهد. شهر بی پایان یک مبارز خودکار مبتنی بر دویدن با PvP ناهمزمان است: سوار بر ریل ها، سلاح ها، تجهیزات و مهارت ها را به صورت ترکیبی ترتیب دهید، و در نیمه شب Rig شما با ساخت بازیکن دیگر مبارزه می کند. آنچه زمانی مدینه فاضله بود، اکنون به لطف جادویی که از بین رفته است، برای همیشه ادامه دارد. در حالی که به سمت پراکندگی بی‌نهایت فشار می‌آورید، ریگ خود را پاکسازی کنید، مبادله کنید و مسلح کنید. ساکنان آن خطرناک هستند. بقیه نجات یافتگان بدتر هستند. هر نقاشی، مدل و صدا در شهر بی پایان توسط تیم کوچک ما در استرالیا ساخته شده است. هیچ AI مولد در هیچ کجا وجود ندارد. بیش از 70 سلاح، آیتم، ابزار و مهارت را در ترکیب‌هایی که برای شکستن تخته بازیکن دیگر ساخته شده‌اند، مرتب کنید. هر کدام را از برنز به نقره، طلا و الماس ارتقا دهید، و تخته خود را در اطراف هر چیزی که می‌گیرید مرتب کنید. آیتم ها و مهارت های بیشتری در راه است. در نیمه شب هر روز درون بازی، ریگ شما با بازیکن دیگری مبارزه می کند. هیولاها نمی توانند جان شما را بگیرند، اما بازیکنان دیگر می توانند: این مبارزه را ببازید و شما شکست بخورید..."
     },
     {
         "title": "Skull and Bones Deluxe Edition",
