@@ -1,24 +1,5 @@
 [
     {
-        "title": "1000xRESIST",
-        "id_in_db": "1000xresist@1797700441",
-        "store": "other",
-        "url": "https://itad.link/018d9591-5056-7246-8ec4-2b74fba29686/",
-        "is_free": true,
-        "discount_text": "100% Off",
-        "steam_app_id": "1675830",
-        "description": "The Peabody Award winning 1000xRESIST is a thrilling sci-fi adventure. 1000 years in the future, humanity is all but extinguished and a disease spread by an alien occupation keeps the survivors underground. You are Watcher. You dutifully fulfil your purpose in service of the ALLMOTHER, until the day you learn a shocking secret that changes everything. In the near future we learn we are not alone in the universe. A mysterious alien race of giant entities arrives. We call them the Occupants. They are not hostile, but it doesn’t matter. Their arrival is a death sentence. Humanity is wiped out in a matter of months, succumbing to a disease the Occupants have brought to our planet. There is one survivor, a teenage girl called Iris. Somehow she is immune. 1000 years later. Iris is not only immune but immortal. She has birthed a new society consisting exclusively of her own clones. She calls them Sisters. They call her the ALLMOTHER. Unlike the ALLMOTHER, the sisters are not immune. They must wear masks 24/7 to avoid breathing the diseased air even in the Orchard - an underground bunker where they live in constant fear of an Occupant attack. The ALLMOTHER lives in her own compound on the front line of the war with the Occupants. All Sisters dream of one day being able to take the train and join her in the fight. Within the Orchard, every sister has an assigned function, while six sisters have special roles to play… Principal - Head of administration and oversight of the Orchard Bang Bang Fire - Head of military Knower - Head of knowledge preservation Fixer - Head of engineering Healer - Head of medical and cloning And you - the new Watcher . Your role is unique. You have the great privilege of reliving and interpreting the memories of the ALLMOTHER through a process known as Communion, made possible by Secretary, your floating AI companion. As the game begins, you are excited to embark on your first Communion. But all is not well. Your closest sister, Fixer, comes to you with a dangerous revelation. You have been lied to. The ALLMOTHER is not what she claims to be. Fixer’s claims rock the foundations of your world, throwing everything you know and believe into doubt. After Fixer is executed for her treason, it falls to you to discover the truth. Dive into the memories of the ALLMOTHER. Explore pivotal moments in her life from high school days and the arrival of the Occupants to the creation of the Orchard and the birth of the first sisters. Jump back and forth through moments in time within these memories to solve puzzles and access locked off areas and secrets. In between Communions, explore the Orchard - a large underground hub area which houses you and your sisters, has many characters to speak to, and holds many things to uncover. Find the truth and reclaim your legacy. Experience perspective shifts both literal and metaphorical as the game blends between 3rd person adventure, visual novel and first person walking simulator while throwing twists, turns and revelations at you until you question everything you think you know. Born from an eclectic set of inspirations, including the games of Yoko Taro (NieR:Automata), the anime of Satoshi Kon (Perfect Blue) and Naoko Yamada (A Silent Voice), and even the theatre of Robert Wilson (Einstein on the Beach), 1000xRESIST tells a story in ways only a game can while simultaneously bringing fresh ideas to interactive storytelling from theatre, dance, performance art, and cinema. Enjoy more than 10 hours of playtime brought to life with over 15,000 lines of fully voiced dialogue from a brilliant cast of Asian-Canadian actors and an incredible soundtrack from two composers. ABOUT THE DEVELOPER 1000xRESIST is created by sunset visitor 斜陽過客, an independent studio based in Vancouver (Canada) dedicated to telling diverse stories through the lens of speculative fiction. We are a group of majority Asian-Canadian diaspora creators with a decade of experience in dance, theatre, music, film, visual arts, and new media arts, bringing our background in the experimental performing arts to interactive media.",
-        "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675830/header.jpg?t=1795802669",
-        "genres": [
-            "Adventure",
-            "Indie"
-        ],
-        "is_multiplayer": false,
-        "is_online": false,
-        "is_dlc_or_addon": false,
-        "persian_summary": "برنده جایزه Peabody 1000xRESIST یک ماجراجویی علمی تخیلی هیجان انگیز است. 1000 سال آینده، بشریت تماماً خاموش می شود و بیماری که توسط یک اشغال بیگانه منتشر می شود، بازماندگان را در زیر زمین نگه می دارد. تو ناظر هستی شما با وظیفه‌شناسی هدف خود را در خدمت به ALLMOTHER انجام می‌دهید، تا روزی که راز تکان‌دهنده‌ای را یاد بگیرید که همه چیز را تغییر می‌دهد. در آینده نزدیک می آموزیم که در جهان تنها نیستیم. یک نژاد بیگانه مرموز از موجودات غول پیکر وارد می شود. ما آنها را اشغالگر می نامیم. آنها خصمانه نیستند، اما مهم نیست. آمدن آنها حکم اعدام است. بشریت در عرض چند ماه از بین می رود و در برابر بیماری ای که اشغالگران به سیاره ما آورده اند تسلیم می شوند. یک بازمانده وجود دارد، یک دختر نوجوان به نام آیریس. یه جورایی مصونه 1000 سال بعد زنبق نه تنها مصون نیست بلکه جاودانه است. او جامعه جدیدی را به وجود آورده است که منحصراً از کلون های خودش تشکیل شده است. او آنها را خواهر خطاب می کند. آنها او را ALLMOTHER می نامند. بر خلاف ALLMOTHER، خواهران مصون نیستند. آنها..."
-    },
-    {
         "title": "Bunnyhop",
         "id_in_db": "bunnyhop@1797280989",
         "store": "other",
@@ -61,6 +42,27 @@
         "persian_summary": "انسان های زامبی پس از آخرالزمان دیگر برترین شکارچیان این دنیا نیستند. برای زنده ماندن به یک استراتژی نیاز دارید. جهان دنیای پسا آخرالزمانی را با بیوم های متنوع کاوش کنید. فالوور شما تنها نیستید. با فالوورهایی که با شما زنده خواهند ماند، از نزدیک همکاری کنید. تجهیزات ویژه تجهیزات مختلفی برای مقابله با این دنیا وجود دارد. هیجان دستیابی به تجهیزات ویژه را تجربه کنید. زامبی از بین بردن انواع زامبی ها از جمله زامبی های معمولی، غول پیکر و زامبی با توانایی های ویژه. مبارزه با سلاح های غوغا، سلاح گرم و سلاح های سنگین، نبردهای متنوع و منحصر به فرد را تجربه کنید. Dungeon سیاه چال های مخفی پراکنده در سراسر جهان را کاوش کنید. وسیله نقلیه برای ایمنی سوار وسیله نقلیه شوید. تبدیل به یک قلعه متحرک خواهد شد. قلعه ساختن یک پایگاه. از شما در برابر زامبی ها محافظت می کند. اتوماسیون امکانات تولید خود را خودکار کنید تا حجم کاری خود را کاهش دهید. Wave شما باید از زامبی هایی که هر شب ازدحام می کنند جان سالم به در ببرید. داستان رازهای این جزیره را کشف کنید. چند نفره شما می توانید به تنهایی از بازی لذت ببرید، اما می توانید..."
     },
     {
+        "title": "Graveyard Keeper",
+        "id_in_db": "graveyard-keeper@1797782631",
+        "store": "other",
+        "url": "https://itad.link/01a2940f-5cc7-70fd-a9f0-cdc4b87cf37b/",
+        "is_free": true,
+        "discount_text": "100% Off",
+        "steam_app_id": "599140",
+        "description": "Graveyard Keeper is the most inaccurate medieval cemetery management sim of all time. Build and manage your own graveyard, and expand into other ventures, while finding shortcuts to cut costs. Use all the resources you can find. After all, this is a game about the spirit of capitalism, and doing whatever it takes to build a thriving business. And it’s also a love story. Face ethical dilemmas. Do you really want to spend money on that proper burger meat for the witch-burning festival, when you have so many resources lying around? Gather valuable materials and craft new items. Expand your Graveyard into a thriving business. Help yourself -- gather the valuable resources scattered across the surrounding areas, and explore what this land has to offer. Quests and corpses. These dead bodies don't need all those organs, do they? Why not grind them up and sell them to the local butcher? Or you can go on proper quests, you roleplayer. Explore mysterious dungeons. No medieval game would be complete without those! Take a trip into the unknown, and find discover new alchemy ingredients -- which may or may not poison a whole bunch of nearby villagers.",
+        "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/07a4abf278d3029bec1bf7dcff9b2852bdde5250/header.jpg?t=1796125337",
+        "genres": [
+            "Adventure",
+            "Indie",
+            "RPG",
+            "Simulation"
+        ],
+        "is_multiplayer": false,
+        "is_online": false,
+        "is_dlc_or_addon": false,
+        "persian_summary": "Graveyard Keeper نادرست ترین سیم کارت مدیریت قبرستان قرون وسطایی در تمام دوران است. قبرستان خود را بسازید و مدیریت کنید، و در سرمایه گذاری های دیگر گسترش دهید، در حالی که میانبرهایی برای کاهش هزینه ها پیدا کنید. از تمام منابعی که می توانید پیدا کنید استفاده کنید. به هر حال، این یک بازی در مورد روح سرمایه داری است، و انجام هر کاری که برای ایجاد یک تجارت پر رونق لازم است. و همچنین یک داستان عاشقانه است. با دوراهی های اخلاقی روبرو شوید. آیا واقعاً می خواهید برای آن گوشت همبرگر مناسب برای جشنواره جادوگر هزینه کنید، در حالی که منابع زیادی در اطراف دارید؟ مواد با ارزش را جمع آوری کنید و اقلام جدید بسازید. قبرستان خود را به یک تجارت پر رونق گسترش دهید. به خود کمک کنید -- منابع ارزشمند پراکنده در مناطق اطراف را جمع آوری کنید و آنچه را که این سرزمین برای ارائه دارد کشف کنید. ماموریت ها و اجساد. این اجساد مرده به همه آن اعضای بدن نیاز ندارند، نه؟ چرا آنها را خرد نمی کنید و به قصاب محلی نمی فروشید؟ یا شما می توانید به ماموریت های مناسب بروید، ای نقش آفرین. سیاه چال های مرموز را کاوش کنید. هیچ بازی قرون وسطایی نمی تواند ..."
+    },
+    {
         "title": "PInlody Midnight Gold",
         "id_in_db": "pinlody-midnight-gold@1796867931",
         "store": "other",
@@ -80,25 +82,6 @@
         "is_online": false,
         "is_dlc_or_addon": false,
         "persian_summary": "جایی در شهر بی پایان، بازمانده دیگری ریگ ساخته است تا شما را شکست دهد. شهر بی پایان یک مبارز خودکار مبتنی بر دویدن با PvP ناهمزمان است: سوار بر ریل ها، سلاح ها، تجهیزات و مهارت ها را به صورت ترکیبی ترتیب دهید، و در نیمه شب Rig شما با ساخت بازیکن دیگر مبارزه می کند. آنچه زمانی مدینه فاضله بود، اکنون به لطف جادویی که از بین رفته است، برای همیشه ادامه دارد. در حالی که به سمت پراکندگی بی‌نهایت فشار می‌آورید، ریگ خود را پاکسازی کنید، مبادله کنید و مسلح کنید. ساکنان آن خطرناک هستند. بقیه نجات یافتگان بدتر هستند. هر نقاشی، مدل و صدا در شهر بی پایان توسط تیم کوچک ما در استرالیا ساخته شده است. هیچ AI مولد در هیچ کجا وجود ندارد. بیش از 70 سلاح، آیتم، ابزار و مهارت را در ترکیب‌هایی که برای شکستن تخته بازیکن دیگر ساخته شده‌اند، مرتب کنید. هر کدام را از برنز به نقره، طلا و الماس ارتقا دهید، و تخته خود را در اطراف هر چیزی که می‌گیرید مرتب کنید. آیتم ها و مهارت های بیشتری در راه است. در نیمه شب هر روز درون بازی، ریگ شما با بازیکن دیگری مبارزه می کند. هیولاها نمی توانند جان شما را بگیرند، اما بازیکنان دیگر می توانند: این مبارزه را ببازید و شما شکست بخورید..."
-    },
-    {
-        "title": "Vampire Party",
-        "id_in_db": "vampire-party@1797613238",
-        "store": "other",
-        "url": "https://itad.link/01a28a18-f78d-7208-a126-507167e58b0b/",
-        "is_free": true,
-        "discount_text": "100% Off",
-        "steam_app_id": "5711280",
-        "description": "Remember those 4-player party games from 30 years ago? What do you mean you were barely born?! Learn something old, come play Vampire Party! Playing Vampire Party is easy: 1) Grab a rock and throw it (at someone else). 2) Grab a missile and throw it (at someone else). 3) Choose your special weapon and throw it (at someone else). 4) Choose someone else and throw them as your special weapon. Huh? But I have no couch. Worry not: \"Couch\" is just a game genre, more famously known as Couch-like. But I have no controllers. Look, we support up to 2 people on the same keyboard, but beyond that you'll need a couple of controllers. But I have no friends. Of course you do. The whole Steam community, in all of its friendliness, is here for you! Alternatively, you can use our Discord to find other players to play online with. Can I play alone? How do you think we tested this most of the time? Of course you can, but it's always funnier with friends. Is there any in-game chat? No, you'll have to use external apps if you want to chat with other players. What's the main difference between Vampire Party and Vampire Survivors? Party is stupid from the get-go. How long to beat the game? Very little, it should take 2-3 hours to try out all the content available. The skill ceiling is low and the game is meant to be just a little time-waster to play with friends. Are there coffins? You bet. Are there vampires?",
-        "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5711280/621a051d00730c1833ef5745e105aeb2fa2803b2/header.jpg?t=1797637102",
-        "genres": [
-            "Action",
-            "Casual"
-        ],
-        "is_multiplayer": true,
-        "is_online": true,
-        "is_dlc_or_addon": false,
-        "persian_summary": "آن بازی های مهمانی 4 نفره مربوط به 30 سال پیش را به خاطر دارید؟ یعنی چی به سختی به دنیا اومدی؟! یک چیز قدیمی یاد بگیرید، بیا پارتی خون آشام را بازی کنید! بازی Vampire Party آسان است: 1) یک سنگ را بردارید و آن را (به طرف دیگری) پرتاب کنید. 2) موشک را بگیرید و آن را (به طرف دیگری) پرتاب کنید. 3) اسلحه مخصوص خود را انتخاب کنید و آن را (به سمت دیگری) پرتاب کنید. 4) شخص دیگری را انتخاب کنید و او را به عنوان سلاح ویژه خود پرتاب کنید. ها؟ اما من کاناپه ندارم. نگران نباشید: \"Couch\" فقط یک ژانر بازی است که بیشتر به عنوان Couch-like شناخته می شود. اما من هیچ کنترلی ندارم. نگاه کنید، ما تا 2 نفر را روی یک صفحه کلید پشتیبانی می کنیم، اما فراتر از آن، به چند کنترلر نیاز دارید. اما من هیچ دوستی ندارم. البته شما انجام می دهید. کل انجمن Steam، با تمام دوستانه بودنش، اینجا برای شماست! از طرف دیگر، می‌توانید از Discord ما برای پیدا کردن بازیکنان دیگر برای بازی آنلاین استفاده کنید. آیا می توانم به تنهایی بازی کنم؟ فکر می‌کنید ما بیشتر اوقات این را چگونه آزمایش کردیم؟ البته می توانید، اما با دوستان همیشه خنده دارتر است. آیا چت درون بازی وجود دارد؟ نه، باید استفاده کنی..."
     },
     {
         "title": "Wondering Heart",
