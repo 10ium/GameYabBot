@@ -1,5 +1,24 @@
 [
     {
+        "title": "Alien: Isolation",
+        "id_in_db": "alien-isolation@1798474191",
+        "store": "other",
+        "url": "https://itad.link/018d959e-f64e-7368-928e-3b430b4cc4e4/",
+        "is_free": true,
+        "discount_text": "100% Off",
+        "steam_app_id": "573530",
+        "description": "The plague destroyed the world you once knew. It destroyed cities, towns and countries. When the plague was first identified by doctors, researchers started working on a cure immediately. The infected people were transported into hospitals to isolate them from other people. But this was not enough to stop it. Researchers failed in finding a cure and there was nothing anyone could do. Slowly the plague started affecting all countries worldwide, and then that's when civilisation collapsed, and that is when the plague infected your country. You remember the plague going through your body, then the next thing you knew, you awoke in a hospital with doctors doing tests on you, they were all wearing masks and protective clothing. You remember the screams going through the hospital as the infected patients started becoming aggressive. Then you went back to sleep and awoke in the hospital, not alone. The plague has also not affected you, you were one of the few that were lucky. But now you will have to escape, but can you do it? As you progress through the game, you will unfold the story and discover what happened to the world. But how far are you willing to go?",
+        "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/573530/header.jpg?t=1520381952",
+        "genres": [
+            "Adventure",
+            "Indie"
+        ],
+        "is_multiplayer": false,
+        "is_online": false,
+        "is_dlc_or_addon": false,
+        "persian_summary": "طاعون دنیایی را که زمانی می شناختید نابود کرد. شهرها، شهرک ها و کشورها را ویران کرد. زمانی که طاعون برای اولین بار توسط پزشکان شناسایی شد، محققان بلافاصله شروع به کار بر روی یک درمان کردند. افراد مبتلا به بیمارستان ها منتقل شدند تا از افراد دیگر جدا شوند. اما این برای متوقف کردن آن کافی نبود. محققان در یافتن درمانی شکست خوردند و هیچ کس نمی توانست انجام دهد. آهسته آهسته طاعون شروع به درگیر شدن در تمام کشورهای جهان کرد، و پس از آن بود که تمدن سقوط کرد، و آن زمانی بود که طاعون کشور شما را مبتلا کرد. به یاد می آوری که طاعون در بدنت می گذرد، بعد چیز بعدی که می دانستی، در بیمارستانی از خواب بیدار شدی که پزشکان روی تو آزمایش می دهند، همه آنها ماسک و لباس محافظ پوشیده بودند. شما فریادهایی را که در بیمارستان می گذرد را به یاد دارید، زمانی که بیماران مبتلا شروع به پرخاشگری کردند. بعد دوباره به خواب رفتی و در بیمارستان از خواب بیدار شدی، نه تنها. طاعون نیز بر شما تأثیری نداشته است، شما از معدود افرادی بودید که خوش شانس بودید. اما حالا تو..."
+    },
+    {
         "title": "Bunnyhop",
         "id_in_db": "bunnyhop@1797280989",
         "store": "other",
@@ -40,27 +59,6 @@
         "is_online": true,
         "is_dlc_or_addon": false,
         "persian_summary": "انسان های زامبی پس از آخرالزمان دیگر برترین شکارچیان این دنیا نیستند. برای زنده ماندن به یک استراتژی نیاز دارید. جهان دنیای پسا آخرالزمانی را با بیوم های متنوع کاوش کنید. فالوور شما تنها نیستید. با فالوورهایی که با شما زنده خواهند ماند، از نزدیک همکاری کنید. تجهیزات ویژه تجهیزات مختلفی برای مقابله با این دنیا وجود دارد. هیجان دستیابی به تجهیزات ویژه را تجربه کنید. زامبی از بین بردن انواع زامبی ها از جمله زامبی های معمولی، غول پیکر و زامبی با توانایی های ویژه. مبارزه با سلاح های غوغا، سلاح گرم و سلاح های سنگین، نبردهای متنوع و منحصر به فرد را تجربه کنید. Dungeon سیاه چال های مخفی پراکنده در سراسر جهان را کاوش کنید. وسیله نقلیه برای ایمنی سوار وسیله نقلیه شوید. تبدیل به یک قلعه متحرک خواهد شد. قلعه ساختن یک پایگاه. از شما در برابر زامبی ها محافظت می کند. اتوماسیون امکانات تولید خود را خودکار کنید تا حجم کاری خود را کاهش دهید. Wave شما باید از زامبی هایی که هر شب ازدحام می کنند جان سالم به در ببرید. داستان رازهای این جزیره را کشف کنید. چند نفره شما می توانید به تنهایی از بازی لذت ببرید، اما می توانید..."
-    },
-    {
-        "title": "Monument Valley 3",
-        "id_in_db": "monument-valley-3@1798390168",
-        "store": "other",
-        "url": "https://itad.link/019e26b3-b2e5-72b5-8c6e-769631f34129/",
-        "is_free": true,
-        "discount_text": "100% Off",
-        "steam_app_id": "3132930",
-        "description": "Set sail for adventure in this new installment of the award-winning Monument Valley game series, exploring an expansive and beautiful world of puzzles. Begin a thrilling new voyage into an enchanting puzzle world. Guide Noor, a young apprentice, through a world of shifting architecture and rising tides as she seeks to restore the fading light. DEFY PERSPECTIVE TO SOLVE PUZZLES Twist gravity. Shift perspectives. Reshape ancient structures. Every puzzle is a new challenge in logic, intuition, and imagination. CHANGE THE WORLD AS YOU EXPLORE From serene temples to crumbling ruins, journey through mesmerising environments bursting with colour, mystery, and meaning. SET SAIL THROUGH RISING TIDES Navigate across shifting seas. Your boat companion is the key to unlocking long-lost secrets and hidden paths. COMPLETE NOOR'S JOURNEY WITH THE GARDEN OF LIFE Embark on a captivating new adventure with Noor in The Garden of Life , the expansion to Monument Valley 3. This continuation of Noor’s voyage features four breathtaking new chapters, each filled with mind-bending puzzles to solve. Grow your village, form emotional bonds with your community, and seek out additional hidden puzzles waiting to be discovered. The Garden of Life is available free for all players of Monument Valley 3. KEY FEATURES • Solve mind-bending puzzles across breathtaking spaces • Discover new environments shaped by illusion and perspective • Experience a rich, emotional journey through impossible geometry and sacred light ustwo games are proud independent developers, best known for the award-winning Monument Valley series, Land’s End, Assemble with Care, and Alba: A Wildlife Adventure.",
-        "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3132930/c0db70a357f790d3ab1ec4058f9bc746297032a4/header.jpg?t=1775663813",
-        "genres": [
-            "Adventure",
-            "Casual",
-            "Indie",
-            "Strategy"
-        ],
-        "is_multiplayer": false,
-        "is_online": false,
-        "is_dlc_or_addon": false,
-        "persian_summary": "در این قسمت جدید از سری بازی‌های Monument Valley که برنده جایزه شده‌اند، برای ماجراجویی سفر کنید و دنیای گسترده و زیبایی از پازل‌ها را کاوش کنید. یک سفر جدید هیجان انگیز را به دنیای معمایی دلربا آغاز کنید. نور، یک شاگرد جوان را در دنیایی از معماری در حال تغییر و جزر و مد در حال افزایش، در حالی که به دنبال بازگرداندن نور محو شده است، راهنمایی کنید. برای حل پازل ها از چشم انداز سرپیچی کنید گرانش را بپیچانید. تغییر دیدگاه ها ساختارهای باستانی را تغییر شکل دهید. هر پازل یک چالش جدید در منطق، شهود و تخیل است. در حین کاوش جهان را تغییر دهید از معابد آرام گرفته تا خرابه های در حال فرو ریختن، در محیط های مسحورکننده پر از رنگ، رمز و راز و معنا سفر کنید. در میان دریاهای متحرک حرکت کنید. همراه قایق شما کلید باز کردن رازهای گمشده و مسیرهای پنهان است. سفر نور با باغ زندگی را کامل کنید با نور در باغ زندگی، گسترش به Monument Valley 3، وارد یک ماجراجویی جدید و جذاب شوید. این ادامه Noor’s..."
     },
     {
         "title": "PInlody Midnight Gold",
