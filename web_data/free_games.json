@@ -1,5 +1,25 @@
 [
     {
+        "title": "Another Crab's Treasure",
+        "id_in_db": "another-crabs-treasure@1798647780",
+        "store": "other",
+        "url": "https://itad.link/01a2c7ae-c6e9-71fa-a86d-e3ab38224955/",
+        "is_free": true,
+        "discount_text": "100% Off",
+        "steam_app_id": "1887840",
+        "description": "Another Crab’s Treasure is a soulslike adventure set in a crumbling underwater world. As Kril the hermit crab, you’ll need to wear the trash around you as shells to withstand attacks from enemies many times your size. Embark on an epic treasure hunt to buy back your repossessed shell, and discover the dark secrets behind the polluted ocean. TRASH OR TREASURE? In this undersea society, trash is not only a way of life, but a valuable resource, used for everything from fashion to firearms. But with the presence of trash comes a mysterious infection known as the Gunk, which could spell doom for the entire ocean. LEARN FROM NATURE As Kril explores the ocean, he'll gain a variety of Umami Techniques—powerful attacks learned from the denizens of the seas. Punch your enemies with the overwhelming might of a Mantis Shrimp, ensnare them with the horrifying Bobbit Worm, and much more. UNEXPLORED DEPTHS The ocean goes deeper than one can imagine. Fight your way through kelp forests, coral reefs, sand castle cities, and even the unfathomable darkness of the deep-sea trenches, all in the name of getting back your prized shell. PLAY AT YOUR OWN PACE Designed to be an approachable experience for newer soulslike players as well as provide a challenge for hardcore fans, Another Crab's Treasure offers something for any level of skill or time commitment. Assist options are provided for those seeking a less frustrating experience, but gluttons for punishment are sure to find the default game a challenge. Challenging soulslike-inspired combat A grand undersea world to explore Over 50 shells to try on and fend off attackers A variety of powerful Umami Abilities to smite your enemies Way Too Many Crabs",
+        "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1887840/header.jpg?t=1785949147",
+        "genres": [
+            "Action",
+            "Adventure",
+            "Indie"
+        ],
+        "is_multiplayer": false,
+        "is_online": false,
+        "is_dlc_or_addon": false,
+        "persian_summary": "Another Crab’s Treasure یک ماجراجویی روحی است که در دنیای در حال فروپاشی زیر آب اتفاق می افتد. به عنوان کریل خرچنگ گوشه نشین، باید زباله های اطراف خود را به عنوان پوسته بپوشانید تا در برابر حملات دشمنان چند برابر اندازه شما مقاومت کنید. برای بازخرید پوسته بازپس گرفته شده خود، یک شکار گنج حماسی را آغاز کنید و اسرار تاریک پشت اقیانوس آلوده را کشف کنید. سطل زباله یا گنج؟ در این جامعه زیر دریا، زباله نه تنها یک روش زندگی است، بلکه یک منبع ارزشمند است که برای همه چیز از مد گرفته تا سلاح گرم استفاده می شود. اما با وجود زباله، یک عفونت مرموز به نام Gunk به وجود می آید که می تواند برای کل اقیانوس عذاب باشد. از طبیعت بیاموزید همانطور که کریل اقیانوس را کاوش می کند، انواع تکنیک های Umami را به دست می آورد — حملات قدرتمندی که از ساکنان دریاها آموخته می شود. دشمنان خود را با قدرت فوق العاده میگوی آخوندک مشت بزنید، آنها را با کرم بابیت وحشتناک به دام بیاندازید، و خیلی چیزهای دیگر. اعماق کشف نشده اقیانوس عمیق تر از چیزی است که بتوان تصور کرد. راه خود را از طریق جنگل های کلپ، صخره های مرجانی،..."
+    },
+    {
         "title": "Bunnyhop",
         "id_in_db": "bunnyhop@1797280989",
         "store": "other",
@@ -63,27 +83,6 @@
         "persian_summary": "جایی در شهر بی پایان، بازمانده دیگری ریگ ساخته است تا شما را شکست دهد. شهر بی پایان یک مبارز خودکار مبتنی بر دویدن با PvP ناهمزمان است: سوار بر ریل ها، سلاح ها، تجهیزات و مهارت ها را به صورت ترکیبی ترتیب دهید، و در نیمه شب Rig شما با ساخت بازیکن دیگر مبارزه می کند. آنچه زمانی مدینه فاضله بود، اکنون به لطف جادویی که از بین رفته است، برای همیشه ادامه دارد. در حالی که به سمت پراکندگی بی‌نهایت فشار می‌آورید، ریگ خود را پاکسازی کنید، مبادله کنید و مسلح کنید. ساکنان آن خطرناک هستند. بقیه نجات یافتگان بدتر هستند. هر نقاشی، مدل و صدا در شهر بی پایان توسط تیم کوچک ما در استرالیا ساخته شده است. هیچ AI مولد در هیچ کجا وجود ندارد. بیش از 70 سلاح، آیتم، ابزار و مهارت را در ترکیب‌هایی که برای شکستن تخته بازیکن دیگر ساخته شده‌اند، مرتب کنید. هر کدام را از برنز به نقره، طلا و الماس ارتقا دهید، و تخته خود را در اطراف هر چیزی که می‌گیرید مرتب کنید. آیتم ها و مهارت های بیشتری در راه است. در نیمه شب هر روز درون بازی، ریگ شما با بازیکن دیگری مبارزه می کند. هیولاها نمی توانند جان شما را بگیرند، اما بازیکنان دیگر می توانند: این مبارزه را ببازید و شما شکست بخورید..."
     },
     {
-        "title": "The Survivalists",
-        "id_in_db": "the-survivalists@1798563321",
-        "store": "other",
-        "url": "https://itad.link/019ce2a7-f7b5-705e-acb5-1f81d1a1e052/",
-        "is_free": true,
-        "discount_text": "100% Off",
-        "steam_app_id": "897450",
-        "description": "The island is alive! Your newfound home will change with day/night cycles as you explore and uncover its secrets. Hunt (or be hunted by!) animals for food and an array of mythical enemies, who aren’t necessarily pleased to see you. Get quests from a Mysterious Stranger or find them washed up on the shore. Prepare to trek into a procedurally generated wilderness, with a variety of biomes, for an adventure that’s unique to every player. Finding the perils of island life too much or just looking to share your building expertise with friends? The Survivalists has you covered! Complete joint adventures, gain loot, trade and ultimately survive together and as you and up to three fellow castaways explore fantastical islands. If you’re in need of a builder, a lumberjack or even a soldier, the monkeys on the island can be tamed and trained to help you with everyday tasks or back you up on raids to a fanatic camp! The Mimic System means a wide variety of functions can be performed by your cheeky new friends, with monkey management becoming key to surviving the island’s challenges. The secret to survival is to make the most of the resources around you. Whether that’s piecing together a primitive axe to chop wood or mixing up a refreshing fruit smoothie to keep the hunger at bay, you can discover recipes and expand your options across food, item or structure crafting trees. Looking for an epic sword to hang on your hut wall or want to lay waste to encroaching hostiles? What you seek could be in one of the many temples scattered around the island. However, getting your hands on the loot won’t be easy so any would-be raiders will need to prepare for their treasure hunting escapades.",
-        "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/897450/header.jpg?t=1784119159",
-        "genres": [
-            "Action",
-            "Adventure",
-            "Casual",
-            "Indie"
-        ],
-        "is_multiplayer": true,
-        "is_online": true,
-        "is_dlc_or_addon": false,
-        "persian_summary": "جزیره زنده است! خانه تازه یافت شده شما با چرخه های روز/شب تغییر می کند و اسرار آن را کشف می کنید. حیوانات را برای غذا و مجموعه ای از دشمنان افسانه ای شکار کنید (یا توسط آنها شکار شوند!) که لزوما از دیدن شما خوشحال نمی شوند. از یک غریبه اسرارآمیز ماموریت بگیرید یا آنها را در ساحل بیابید. برای سفر به یک طبیعت بیابانی که به طور رویه ای تولید شده است، با انواع بیوم ها، برای ماجراجویی که برای هر بازیکنی منحصر به فرد است، آماده شوید. آیا خطرات زندگی جزیره را بیش از حد پیدا می کنید یا فقط به دنبال به اشتراک گذاشتن تخصص ساختمانی خود با دوستان هستید؟ Survivalists شما را تحت پوشش قرار داده است! ماجراجویی های مشترک را کامل کنید، غارت به دست آورید، تجارت کنید و در نهایت با هم زنده بمانید و شما و حداکثر سه نفر دیگر از غارها جزایر خارق العاده را کشف کنید. اگر به یک سازنده، یک چوب‌بر یا حتی یک سرباز نیاز دارید، میمون‌های جزیره را می‌توان رام کرد و آموزش داد تا در کارهای روزمره به شما کمک کنند یا در حمله به یک اردوگاه متعصب از شما حمایت کنند! سیستم Mimic به این معنی است که طیف گسترده ای از عملکردها را می توان توسط ..."
-    },
-    {
         "title": "Together After Dark",
         "id_in_db": "together-after-dark@1798256025",
         "store": "other",
@@ -138,6 +137,6 @@
         "is_multiplayer": true,
         "is_online": false,
         "is_dlc_or_addon": false,
-        "persian_summary": "Civilization VI راه‌های جدیدی برای تعامل با دنیای شما ارائه می‌کند: شهرها اکنون به صورت فیزیکی در سراسر نقشه گسترش می‌یابند، تحقیقات فعال در فناوری و فرهنگ پتانسیل جدیدی را باز می‌کند، و رهبران رقیب برنامه‌های خود را بر اساس ویژگی‌های تاریخی خود دنبال می‌کنند، زیرا شما برای یکی از پنج راه برای دستیابی به پیروزی در بازی رقابت می‌کنید. شگفتی های امپراطوری خود را در سراسر نقشه مشاهده کنید که قبلاً هرگز دیده نشده بود. هر منطقه، شگفتی، و بهبود بر اساس سحرخیز خاص خود ساخته شده است و به شما امکان می دهد شهر خود را مطابق با دلخواه خود سفارشی کنید. از مرکز تجاری تا بندر فضایی، هر منطقه پاداش های منحصر به فرد و قدرتمندی را ارائه می دهد. انتخاب کنید و انتخاب کنید که کدام منطقه را متناسب با نیازهای خود بسازید! بهتر از مخالفان خود بسازید، خود را به صورت استراتژیک برای متحدان خود قرار دهید و به بهترین تمدن روی زمین تبدیل شوید. پیشرفت تمدن خود را در طول تاریخ تقویت کنید تا قبل از هر کس دیگری قفل پاداش های قدرتمند را باز کنید! برای پیشرفت سریعتر، از واحدهای خود برای کاوش فعال، توسعه محیط خود و... استفاده کنید."
+        "persian_summary": "Civilization VI راه‌های جدیدی برای تعامل با دنیای شما ارائه می‌کند: شهرها اکنون به صورت فیزیکی در سراسر نقشه گسترش می‌یابند، تحقیقات فعال در فناوری و فرهنگ پتانسیل جدیدی را باز می‌کند، و رهبران رقیب برنامه‌های خود را بر اساس ویژگی‌های تاریخی خود دنبال می‌کنند، زیرا شما برای یکی از پنج راه برای دستیابی به پیروزی در بازی رقابت می‌کنید. شگفتی‌های امپراطوری خود را که در سراسر نقشه پخش شده‌اند، ببینید. هر منطقه، شگفتی، و بهبود بر روی هجوم خود ساخته شده است و به شما امکان می دهد شهر خود را مطابق با دلخواه خود سفارشی کنید. از مرکز تجاری تا بندر فضایی، هر منطقه پاداش های منحصر به فرد و قدرتمندی را ارائه می دهد. انتخاب کنید و انتخاب کنید که کدام منطقه را متناسب با نیازهای خود بسازید! بهتر از مخالفان خود بسازید، خود را به صورت استراتژیک برای متحدان خود قرار دهید و به بهترین تمدن روی زمین تبدیل شوید. پیشرفت تمدن خود را در طول تاریخ تقویت کنید تا قبل از هر کس دیگری قفل پاداش های قدرتمند را باز کنید! برای پیشرفت سریعتر، از واحدهای خود برای کاوش فعال، توسعه محیط خود و... استفاده کنید."
     }
 ]
